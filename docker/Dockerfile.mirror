@@ -1,0 +1,3 @@
+FROM openjdk:17
+COPY connect-mirror-4.0.0.jar /opt/kafka/libs/
+CMD ["java","-cp","/opt/kafka/libs/connect-mirror-4.0.0.jar","org.apache.kafka.connect.mirror.MirrorSourceTask"]

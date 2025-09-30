@@ -1,0 +1,6 @@
+FROM openjdk:17
+#COPY producer.jar /opt/producer/
+
+COPY target/commit-log-producer-0.1.0.jar /app/commit-log-producer.jar
+#ENTRYPOINT ["java","-jar","/app/commit-log-producer.jar"]
+CMD ["java","-cp","/opt/producer/producer.jar","CommitLogProducer","1000"]
